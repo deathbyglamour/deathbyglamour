@@ -1,4 +1,7 @@
 <p align="center">
+<a href=https://x.com/GOOMYLOID>Art Credits</a>
+</p>
+<p align="center">
     <img width="450" src="https://i.postimg.cc/nr6zzVvj/tumblr-1422367e40948274dc8df2b8760d0cfc-5d293617-2048.png">
 </p>
 
